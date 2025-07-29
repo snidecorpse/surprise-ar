@@ -3,9 +3,9 @@ import Script from 'next/script'
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html>
       <head>
-        {/* load the model‑viewer web component */}
+        {/* load the model‑viewer polyfill/component */}
         <Script
           type="module"
           src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"
